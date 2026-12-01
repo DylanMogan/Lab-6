@@ -33,7 +33,7 @@ function recalculate() {
   } else if (modelName == "CPRG") {
     totalCost = duration * 213;
   }
-  costLabel.innerHTML(totalCost);
+  costLabel.innerHTML = totalCost;
 }
 
 /****************** model button logic ******************/
@@ -62,6 +62,8 @@ function changeModel() {
   } else if (modelName == "CPRG") {
     modelText.innerHTML = "Model XYZ";
     modelName = "XYZ";
+  } else {
+    alert("button broken");
   }
   recalculate();
 }
@@ -78,3 +80,14 @@ function changeModel() {
 */
 
 // INSERT YOUR CODE HERE
+
+let changeDurationButton = document
+  .getElementById("duration-button")
+  .addEventListener("click", changeDuration);
+
+function changeDuration() {
+  let durationText = document.getElementById("duration-text");
+  let duration = prompt("heelo");
+  durationText.innerHTML = duration;
+  recalculate();
+}
