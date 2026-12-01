@@ -57,9 +57,11 @@ let modelText = document.getElementById("model-text");
 
 function changeModel() {
   if (modelName == "XYZ") {
-    modelText.innerHTML("Model CPRG");
+    modelText.innerHTML = "Model CPRG";
+    modelName = "CPRG";
   } else if (modelName == "CPRG") {
-    modelText.innerHTML("Model XYZ");
+    modelText.innerHTML = "Model XYZ";
+    modelName = "XYZ";
   }
   recalculate();
 }
