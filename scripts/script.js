@@ -87,7 +87,7 @@ let changeDurationButton = document
 
 function changeDuration() {
   let durationText = document.getElementById("duration-text");
-  let duration = prompt("heelo");
+  duration = parseInt(prompt("how long would you like to book?"));
   durationText.innerHTML = duration;
   recalculate();
 }
